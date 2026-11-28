@@ -10,6 +10,9 @@ struct Hasil_tes
     char kategori [100];
 };
 
+    struct Hasil_tes data[MAX_TES];
+    int total_tes = 0;
+    
 #include "tes_kecocokan.h"
 #include "riwayat_tes.h"
 #include "cari_hasil.h"
@@ -17,23 +20,67 @@ struct Hasil_tes
 #include "tentang.h"
 
 int main() {
-    struct Hasil_tes data[MAX_TES];
-    int total_tes = 0;
     int pilihan;
+    FILE *file;
+
+    file = fopen("riwayat_teks.txt", "r");
+
+if (file != NULL) {
+    char baris[200];
+    int i;
+
+    for (i = 0; i < 4; i++) {
+        fgets(baris, 200, file);
+    }
+
+    while (total_tes < MAX_TES) {
+        if (fscanf(file,
+            " HASIL TES KE-%*d\n"
+            "----------------------------------------\n"
+            "Nama Cewek  : %99[^\n]\n"
+            "Nama Cowok  : %99[^\n]\n"
+            "Persentase  : %d%%\n"
+            "Kategori    : %99[^\n]\n"
+            "========================================\n",
+            data[total_tes].namacewek, data[total_tes].namacowok,
+            &data[total_tes].persentase, data[total_tes].kategori) != 4) {
+            break;
+        }
+
+        total_tes++;
+    }
+
+    fclose(file);
+}
 
     do {
-        printf("\n---------- PAIRFECT ----------\n");
-        printf("| Find Your Perfect Match! |\n");
-        printf("1. Mulai Tes\n");
-        printf("2. Riwayat Tes\n");
-        printf("3. Cari Tes\n");
-        printf("4. Statistik Tes\n");
-        printf("5. Tentang Program\n");
-        printf("0. Keluar\n");
+        printf("\n==============================\n");
+        printf("|--------- PAIRFECT ---------|\n");
+        printf("==============================\n");
+        printf("|  Find Your Perfect Match!  |\n");
+        printf("==============================\n");
+        printf("| 1. Mulai Tes               |\n");
+        printf("| 2. Riwayat Tes             |\n");
+        printf("| 3. Cari Tes                |\n");
+        printf("| 4. Statistik Tes           |\n");
+        printf("| 5. Tentang Program         |\n");
+        printf("| 0. Keluar                  |\n");
+        printf("==============================\n");
         printf("Pilihan : ");
 
-        scanf("%d", &pilihan);
-        getchar();
+         if (scanf("%d", &pilihan) != 1) {
+            printf("Input harus berupa bilangan bulat!\n");
+
+            while (getchar() != '\n');
+            pilihan = -1;
+        } else {
+            if (getchar() != '\n') {
+                printf("Input tidak valid!\n");
+
+                while (getchar() != '\n');
+                pilihan = -1;
+            }
+        }
 
         switch (pilihan)
         {
@@ -44,7 +91,7 @@ int main() {
             riwayat_tes();
             break;
         case 3:
-            cari_tes();
+            cari_hasil();
             break;
         case 4:
             statistik_tes();

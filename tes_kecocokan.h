@@ -1,3 +1,3 @@
-void tes_kecocokan(){
+void tes_kecocokan() {
     
 }
