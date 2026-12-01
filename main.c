@@ -10,8 +10,14 @@ struct Hasil_tes
     char kategori [100];
 };
 
-    struct Hasil_tes data[MAX_TES];
-    int total_tes = 0;
+    struct Hasil_tes data[MAX_TES] = {
+    {"Nia", "Ari", 24, "Kurang Cocok"},
+    {"Rina", "Rizky", 45, "Cukup Cocok"},
+    {"Meimei", "Mail", 73, "Cocok"},
+    {"Bella", "Daffa", 82, "Sangat Cocok"}
+};
+
+int total_tes = 4;
     
 #include "tes_kecocokan.h"
 #include "riwayat_tes.h"
