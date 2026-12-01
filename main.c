@@ -10,6 +10,7 @@ struct Hasil_tes
     char kategori [100];
 };
 
+// beberapa data yang dah tersimpan (biar gak kosong aja)
     struct Hasil_tes data[MAX_TES] = {
     {"Nia", "Ari", 24, "Kurang Cocok"},
     {"Rina", "Rizky", 45, "Cukup Cocok"},

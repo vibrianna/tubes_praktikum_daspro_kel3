@@ -22,7 +22,7 @@ int validasi_nama(char nama[]) {
     return ada_huruf;
 }
 
-// 3. menghitung jumlah kemunculan setiap huruf (vibri)
+// 3. menghitung jumlah kemunculan setiap huruf gabungan nama (vibri)
 int hitung_huruf(char nama[], int angka[]) {
     int i, j, jumlah, sudah_ada;
     int posisi = 0;
