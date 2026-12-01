@@ -1,0 +1,39 @@
+========================================
+              PAIRFECT
+        Find Your Perfect Match!
+========================================
+             HASIL TES KE-1
+----------------------------------------
+Nama Cewek  : Nia
+Nama Cowok  : Ari
+Persentase  : 24%
+Kategori    : Kurang Cocok
+========================================
+             HASIL TES KE-2
+----------------------------------------
+Nama Cewek  : Rina
+Nama Cowok  : Rizky
+Persentase  : 45%
+Kategori    : Cukup Cocok
+========================================
+             HASIL TES KE-3
+----------------------------------------
+Nama Cewek  : Meimei
+Nama Cowok  : Mail
+Persentase  : 73%
+Kategori    : Cocok
+========================================
+             HASIL TES KE-4
+----------------------------------------
+Nama Cewek  : Bella
+Nama Cowok  : Daffa
+Persentase  : 82%
+Kategori    : Sangat Cocok
+========================================
+             HASIL TES KE-5
+----------------------------------------
+Nama Cewek  : riza
+Nama Cowok  : jungkook
+Persentase  : 75%
+Kategori    : Cocok
+========================================
