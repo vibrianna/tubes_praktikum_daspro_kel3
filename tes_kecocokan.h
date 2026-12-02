@@ -25,7 +25,7 @@ int validasi_nama(char nama[]) {
 // 3. menghitung jumlah kemunculan setiap huruf gabungan nama (vibri)
 int hitung_huruf(char nama[], int angka[]) {
     int i, j, jumlah, sudah_ada;
-    int posisi = 0;
+    int index = 0;
     char huruf;
 
     printf("\n========== PERHITUNGAN HURUF ==========\n");
@@ -54,13 +54,13 @@ int hitung_huruf(char nama[], int angka[]) {
 
                 printf("%c = %d\n", huruf, jumlah);
 
-                angka[posisi] = jumlah;
-                posisi++;
+                angka[index] = jumlah;
+                index++;
             }
         }
     }
 
-    return posisi;
+    return index;
 }
 
 // 4. menghitung kecocokan berdasarkan jumlah kemunculan huruf (vibri)
@@ -90,13 +90,11 @@ int hitung_kecocokan(int angka[], int jumlah) {
 
             angka[i] = (kiri + kanan) % 10;
 
-            printf("%d + %d = %d -> %d\n",
-                   kiri, kanan, kiri + kanan, angka[i]);
+            printf("%d + %d = %d -> %d\n", kiri, kanan, kiri + kanan, angka[i]);
         }
 
         if (jumlah % 2 == 1) {
-            printf("Angka tengah %d tetap dibawa.\n",
-                   angka[jumlah / 2]);
+            printf("Angka tengah %d tetap dibawa.\n", angka[jumlah / 2]);
         }
 
         jumlah = (jumlah + 1) / 2;
